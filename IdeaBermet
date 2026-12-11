@@ -1,0 +1,2 @@
+1. Kyrgyz law assistant
+A person asks in plain language (“how do I register as a sole proprietor?”, “what are my rights as a tenant?”). The bot searches a database of laws and answers with a link to the exact article. Problem: laws are long and written in complex language
